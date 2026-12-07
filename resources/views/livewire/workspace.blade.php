@@ -107,9 +107,21 @@
                             @php
                                 $folderColor = match($item->color) {
                                     'stone' => 'text-neutral-500',
-                                    'blue' => 'text-blue-600',
+                                    'red' => 'text-red-600',
+                                    'orange' => 'text-orange-500',
                                     'amber' => 'text-amber-500',
+                                    'yellow' => 'text-yellow-400',
+                                    'lime' => 'text-lime-500',
                                     'emerald' => 'text-emerald-600',
+                                    'teal' => 'text-teal-500',
+                                    'cyan' => 'text-cyan-500',
+                                    'sky' => 'text-sky-500',
+                                    'blue' => 'text-blue-600',
+                                    'indigo' => 'text-indigo-600',
+                                    'violet' => 'text-violet-600',
+                                    'purple' => 'text-purple-600',
+                                    'fuchsia' => 'text-fuchsia-500',
+                                    'pink' => 'text-pink-500',
                                     'rose' => 'text-rose-500',
                                     default => 'text-neutral-950',
                                 };
@@ -164,8 +176,27 @@
                     </div>
                     <fieldset>
                         <legend class="mb-2 text-xs font-medium text-neutral-500">Warna Folder</legend>
-                        <div class="flex gap-2.5">
-                            @foreach(['black' => 'bg-neutral-950', 'stone' => 'bg-neutral-500', 'blue' => 'bg-blue-600', 'amber' => 'bg-amber-500', 'emerald' => 'bg-emerald-600', 'rose' => 'bg-rose-500'] as $option => $swatch)
+                        <div class="flex flex-wrap gap-2.5">
+                            @foreach([
+                                'black' => 'bg-neutral-950',
+                                'stone' => 'bg-neutral-500',
+                                'red' => 'bg-red-600',
+                                'orange' => 'bg-orange-500',
+                                'amber' => 'bg-amber-500',
+                                'yellow' => 'bg-yellow-400',
+                                'lime' => 'bg-lime-500',
+                                'emerald' => 'bg-emerald-600',
+                                'teal' => 'bg-teal-500',
+                                'cyan' => 'bg-cyan-500',
+                                'sky' => 'bg-sky-500',
+                                'blue' => 'bg-blue-600',
+                                'indigo' => 'bg-indigo-600',
+                                'violet' => 'bg-violet-600',
+                                'purple' => 'bg-purple-600',
+                                'fuchsia' => 'bg-fuchsia-500',
+                                'pink' => 'bg-pink-500',
+                                'rose' => 'bg-rose-500',
+                            ] as $option => $swatch)
                                 <label class="cursor-pointer">
                                     <input type="radio" wire:model="color" value="{{ $option }}" class="peer sr-only">
                                     <span class="block size-7 rounded-full {{ $swatch }} ring-offset-2 peer-checked:ring-2 peer-checked:ring-neutral-600" title="{{ $option }}"></span>

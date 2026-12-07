@@ -84,7 +84,11 @@ class Workspace extends Component
         abort_unless($this->modal === 'folder', 403);
         $this->validate([
             'name' => ['required', 'string', 'max:255'],
-            'color' => ['required', Rule::in(['black', 'stone', 'blue', 'amber', 'emerald', 'rose'])],
+            'color' => ['required', Rule::in([
+                'black', 'stone', 'red', 'orange', 'amber', 'yellow',
+                'lime', 'emerald', 'teal', 'cyan', 'sky', 'blue',
+                'indigo', 'violet', 'purple', 'fuchsia', 'pink', 'rose',
+            ])],
             'passwordEnabled' => ['boolean'],
             'newPassword' => ['nullable', 'string', 'max:255'],
         ]);
